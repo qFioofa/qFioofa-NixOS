@@ -19,6 +19,7 @@ let
   wc = "${pkgs.coreutils}/bin/wc";
   date = "${pkgs.coreutils}/bin/date";
   sleep = "${pkgs.coreutils}/bin/sleep";
+  stty = "${pkgs.coreutils}/bin/stty";
   tail = "${pkgs.coreutils}/bin/tail";
   id = "${pkgs.coreutils}/bin/id";
   uname = "${pkgs.coreutils}/bin/uname";
@@ -80,7 +81,7 @@ let
     (sh "feedback.sh" { inherit id tmux awk sed wc tail date sleep; });
 
   lockLayout = pkgs.writeShellScript "lock-layout" (sh "layout.sh" {
-    inherit tmux;
+    inherit tmux stty;
     lockTmuxConf = "${lockTmuxConf}";
     activity = "${activity}";
     notifsPane = "${notifsPane}";
@@ -124,7 +125,7 @@ let
   ];
 
   lockBin = pkgs.writeShellScriptBin "lock" (sh "lock.sh" {
-    inherit flock id swaylock font;
+    inherit flock id swaylock font tmux;
     swaylockColors = swaylockColors;
     lockBackground = "${lockBackground}";
   });
