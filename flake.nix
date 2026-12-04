@@ -72,6 +72,17 @@
     wezterm-config.url = "github:qFioofa/qFioofa-wezterm";
     tmux-config.url = "github:qFioofa/qFioofa-tmux";
     lazygit-config.url = "github:qFioofa/qFioofa-LazyGit";
+
+    # Pi CLI. Pinned to a release tag; nixpkgs follows the pinned revision
+    # above to avoid a second copy in the closure.
+    pi = {
+      url = "github:earendil-works/pi/v1.8.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # Pi config (separate repo). Local path for the first run; switch to
+    # github:qFioofa/pi after the repo has its first commit.
+    pi-config.url = "path:/home/qFioofa/qf/pi";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, niri, nixos-wsl, ... }:

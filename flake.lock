@@ -115,11 +115,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795713076,
-        "narHash": "sha256-GUY/RHSSnAJKKI3xk7xrSXrsXFgIOgFrRJOD4uub5J8=",
+        "lastModified": 1796401240,
+        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "361da94fb55c67094ec47322d2757d6616a0de92",
+        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
         "type": "github"
       },
       "original": {
@@ -235,6 +235,22 @@
       "original": {
         "owner": "NixOS",
         "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-darwin-x64": {
+      "locked": {
+        "lastModified": 1788334797,
+        "narHash": "sha256-nskSa8kDimM7F0VFSP8IdoSNo4G0vKzOtxwvOFpoGDI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c19db427a1fdfc7591c0b0baeb4665dcef2c61da",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -390,6 +406,40 @@
         "type": "github"
       }
     },
+    "pi": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nixpkgs-darwin-x64": "nixpkgs-darwin-x64"
+      },
+      "locked": {
+        "lastModified": 1796299966,
+        "narHash": "sha256-2ED0qTKjbaIRfHq5Y8Rj72gGQHsTWwtDz3/cT5MwHc0=",
+        "owner": "earendil-works",
+        "repo": "pi",
+        "rev": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "earendil-works",
+        "ref": "v1.8.0",
+        "repo": "pi",
+        "type": "github"
+      }
+    },
+    "pi-config": {
+      "locked": {
+        "lastModified": 1796409468,
+        "narHash": "sha256-XXgGhs+mCOF5Vtmc8S4DDn1wKy++FWnEVy+pfxxTWvM=",
+        "path": "/home/qFioofa/qf/pi",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/qFioofa/qf/pi",
+        "type": "path"
+      }
+    },
     "root": {
       "inputs": {
         "ghostty-config": "ghostty-config",
@@ -403,6 +453,8 @@
         "nixpkgs-regreet": "nixpkgs-regreet",
         "nixpkgs-ruby": "nixpkgs-ruby",
         "nvim-config": "nvim-config",
+        "pi": "pi",
+        "pi-config": "pi-config",
         "tele": "tele",
         "tg-ws-proxy": "tg-ws-proxy",
         "tmux-config": "tmux-config",

@@ -8,5 +8,6 @@
     ./tmux.nix
     ./lazygit.nix
     ./clangd.nix
+    ./pi.nix
   ];
 }
